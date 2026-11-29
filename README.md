@@ -27,7 +27,7 @@ assets/
 
 ## Formulário de contato
 
-O formulário usa o [FormSubmit](https://formsubmit.co) (gratuito, sem cadastro), que envia as mensagens para `fbsj.tecnologia@outlook.com`.
+O formulário usa o [FormSubmit](https://formsubmit.co) (gratuito, sem cadastro), que envia as mensagens para `contato@fbsj-tecnologia.com.br`.
 Na **primeira** mensagem enviada pelo site, o FormSubmit manda um e-mail de ativação para esse endereço — é preciso clicar em **Activate Form** uma única vez.
 O botão "Enviar pelo WhatsApp" funciona sempre, sem depender de serviço externo.
 
