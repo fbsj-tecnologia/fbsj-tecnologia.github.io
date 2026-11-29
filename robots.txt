@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fbsj-tecnologia.github.io/sitemap.xml
+Sitemap: https://fbsj-tecnologia.com.br/sitemap.xml
