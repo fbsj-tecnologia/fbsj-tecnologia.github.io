@@ -6,6 +6,14 @@
   'use strict';
   const WHATSAPP = '5561986183317';
   const EMAIL = 'contato@fbsj-tecnologia.com.br';
+  /* EmailJS: e-mail recebido no visual FBSJ (template HTML próprio).
+     Preencha com os dados do painel emailjs.com. Enquanto estiver vazio,
+     o formulário continua usando o FormSubmit. */
+  const EMAILJS = {
+    serviceId: '',
+    templateId: '',
+    publicKey: '',
+  };
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -211,13 +219,43 @@
       submitBtn.disabled = true;
       setMsg('Enviando…');
       try {
-        const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify(data()),
-        });
-        const json = await res.json().catch(() => ({}));
-        if (!res.ok || String(json.success) === 'false') throw new Error(json.message || 'erro');
+        const d = data();
+        let enviado = false;
+        if (EMAILJS.serviceId && EMAILJS.templateId && EMAILJS.publicKey) {
+          try {
+            const res = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                service_id: EMAILJS.serviceId,
+                template_id: EMAILJS.templateId,
+                user_id: EMAILJS.publicKey,
+                template_params: {
+                  nome: d.nome || '-',
+                  empresa: d.empresa || '-',
+                  email: d.email || '-',
+                  whatsapp: d.whatsapp || '-',
+                  whatsapp_link: (d.whatsapp || '').replace(/\D/g, ''),
+                  servico: d.servico || '-',
+                  mensagem: d.mensagem || '-',
+                  data_envio: new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }),
+                  reply_to: d.email || '',
+                },
+              }),
+            });
+            enviado = res.ok;
+          } catch (_) { enviado = false; }
+        }
+        if (!enviado) {
+          // Alternativa: FormSubmit
+          const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(d),
+          });
+          const json = await res.json().catch(() => ({}));
+          if (!res.ok || String(json.success) === 'false') throw new Error(json.message || 'erro');
+        }
         form.reset();
         setMsg('Mensagem enviada! A FBSJ vai responder em breve.', 'ok');
       } catch (err) {
