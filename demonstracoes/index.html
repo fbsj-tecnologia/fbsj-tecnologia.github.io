@@ -1228,12 +1228,13 @@ body.menu-open:after{content:"";position:fixed;inset:0;background:#02091688;z-in
   width: 0 !important;
   height: 0 !important;
 }
-.exp-footer{background:#07162e;color:#d6e5f8;padding:24px 0;border-top:1px solid rgba(0,212,255,.2);margin-top:40px}.exp-footer .container{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px}.exp-footer a{color:#6dd9ff;text-decoration:none;font-weight:700}.exp-footer small{width:100%;color:#91a8c4}@media(max-width:760px){.exp-nav{gap:10px;flex-wrap:wrap;justify-content:flex-end}.exp-nav a{font-size:11px}.exp-footer .container{align-items:flex-start;flex-direction:column}}\n</style>
+.nav__toggle{display:none;width:44px;height:44px;flex:0 0 44px;border-radius:12px;border:1px solid #ffffff35;background:#ffffff0b;position:relative;cursor:pointer}.nav__toggle span{position:absolute;left:12px;right:12px;height:2px;background:#fff;border-radius:2px;transition:transform .25s,top .25s,opacity .2s}.nav__toggle span:nth-child(1){top:14px}.nav__toggle span:nth-child(2){top:21px}.nav__toggle span:nth-child(3){top:28px}.nav.is-open .nav__toggle span:nth-child(1){top:21px;transform:rotate(45deg)}.nav.is-open .nav__toggle span:nth-child(2){opacity:0}.nav.is-open .nav__toggle span:nth-child(3){top:21px;transform:rotate(-45deg)}.exp-footer{background:#07162e;color:#d6e5f8;padding:24px 0;border-top:1px solid rgba(0,212,255,.2);margin-top:40px}.exp-footer .container{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px}.exp-footer a{color:#6dd9ff;text-decoration:none;font-weight:700}.exp-footer small{width:100%;color:#91a8c4}@media(max-width:760px){.nav__toggle{display:block}.site-header .nav__menu{position:absolute;top:88px;left:15px;right:15px;display:flex;flex-direction:column;align-items:stretch;gap:2px;padding:12px;background:#07162e;border:1px solid #ffffff24;border-radius:14px;box-shadow:0 18px 45px #0005;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}.site-header.nav.is-open .nav__menu{opacity:1;visibility:visible;transform:none}.site-header .nav__menu a{padding:12px 14px;font-size:14px}.site-header .header-right{display:none}.exp-footer .container{align-items:flex-start;flex-direction:column}}\n</style>
 </head>
 <body>
-<header class="site-header nav nav--solid"><div class="container header-inner nav__inner">
+<header class="site-header nav nav--solid" id="nav"><div class="container header-inner nav__inner">
 <a class="brand" href="/" aria-label="Página inicial FBSJ"><img src="/assets/img/logo-96.png" alt="" width="40" height="40"><span class="brand__name">FBSJ <span>Tecnologia</span></span></a>
-<nav class="exp-nav" aria-label="Navegação principal"><a href="/">Início</a><a href="/solucoes/">Soluções</a><a href="/demonstracoes/" aria-current="page">Demonstrações</a><a href="/diagnostico/">Diagnóstico</a><a href="/#contato">Contato</a></nav>
+<nav class="exp-nav nav__menu" id="menu" aria-label="Navegação principal"><a href="/" data-nav>Início</a><a href="/solucoes/" data-nav>Soluções</a><a href="/demonstracoes/" aria-current="page" data-nav>Demonstrações</a><a href="/diagnostico/" data-nav>Diagnóstico</a><a href="/#contato" data-nav>Contato</a></nav>
+<button class="nav__toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 <div class="header-right"><a class="back-to-site" href="/" aria-label="Voltar ao site principal">← <span>Voltar ao site</span></a></div>
 </div></header>
 <main><div class="container">
@@ -1763,5 +1764,6 @@ document.querySelectorAll('.app-window').forEach(app=>{
 })();
 </script>
 <footer class="exp-footer"><div class="container"><b>FBSJ Tecnologia</b><span>Conheça nossas soluções e demonstrações de software empresarial.</span><a href="/">Página inicial</a><a href="/solucoes/">Soluções</a><a href="/diagnostico/">Diagnóstico gratuito</a><a href="/politica-de-privacidade.html">Política de Privacidade</a><a href="mailto:contato@fbsj-tecnologia.com.br">Contato</a><small>FBSJ Tecnologia e Desenvolvimento LTDA - EPP · CNPJ 57.205.420/0001-21</small></div></footer>
+<script src="/assets/js/main.js" defer></script>
 </body>
 </html>
