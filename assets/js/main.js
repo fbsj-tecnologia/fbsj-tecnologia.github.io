@@ -259,18 +259,13 @@
         form.reset();
         setMsg('Mensagem enviada! A FBSJ vai responder em breve.', 'ok');
       } catch (err) {
-        setMsg('Não foi possível enviar agora. Use o botão "Enviar pelo WhatsApp" ou escreva para ' + EMAIL + '.', 'err');
+        setMsg('Não foi possível enviar agora. Tente novamente ou escreva para ' + EMAIL + '.', 'err');
       } finally {
         submitBtn.disabled = false;
       }
     });
 
-    $('#form-whatsapp')?.addEventListener('click', () => {
-      if (!validate()) return;
-      const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(whatsappText(data()))}`;
-      window.open(url, '_blank', 'noopener');
-      setMsg('Abrindo o WhatsApp com a sua mensagem…', 'ok');
-    });
+;
   }
 })();
 
