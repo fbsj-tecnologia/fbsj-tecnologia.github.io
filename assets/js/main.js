@@ -256,8 +256,8 @@
           const json = await res.json().catch(() => ({}));
           if (!res.ok || String(json.success) === 'false') throw new Error(json.message || 'erro');
         }
-        form.reset();
-        setMsg('Mensagem enviada! A FBSJ vai responder em breve.', 'ok');
+        window.dispatchEvent(new CustomEvent('fbsj:lead-success', { detail: { source: 'contact-form' } }));
+        window.location.assign('/obrigado.html?origem=contato');
       } catch (err) {
         setMsg('Não foi possível enviar agora. Use o botão "Enviar pelo WhatsApp" ou escreva para ' + EMAIL + '.', 'err');
       } finally {
