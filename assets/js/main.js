@@ -202,16 +202,6 @@
       if (!ok) setMsg('Preencha nome, um e-mail válido e a descrição do projeto.', 'err');
       return ok;
     };
-    const whatsappText = (d) => [
-      'Olá, FBSJ Tecnologia! Vim pelo site.',
-      `Nome: ${d.nome || '-'}`,
-      d.empresa ? `Empresa: ${d.empresa}` : '',
-      d.email ? `E-mail: ${d.email}` : '',
-      d.whatsapp ? `WhatsApp: ${d.whatsapp}` : '',
-      `Serviço: ${d.servico}`,
-      `Projeto: ${d.mensagem || '-'}`,
-    ].filter(Boolean).join('\n');
-
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (form.elements._honey.value) return; // bot
@@ -264,8 +254,6 @@
         submitBtn.disabled = false;
       }
     });
-
-;
   }
 })();
 
