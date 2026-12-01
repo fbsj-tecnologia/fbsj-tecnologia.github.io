@@ -180,10 +180,10 @@
   }
 
   /* ---------- Formulário de contato ----------
-     Envio: FormSubmit (https://formsubmit.co), serviço gratuito que encaminha
-     o formulário para o e-mail da FBSJ. Na primeira mensagem o FormSubmit envia
-     um e-mail de ativação para contato@fbsj-tecnologia.com.br — basta confirmar.
-     Alternativa sempre disponível: botão "Enviar pelo WhatsApp". */
+     Envio via EmailJS quando configurado; caso contrário, utiliza o endpoint
+     AJAX do FormSubmit para encaminhar a mensagem ao e-mail institucional.
+     Se os dois serviços falharem, orienta o visitante a tentar novamente
+     ou escrever diretamente para o e-mail da FBSJ. */
   const form = $('#form-contato');
   if (form) {
     const msg = $('.form__msg', form);
