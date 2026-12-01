@@ -840,3 +840,69 @@ p { margin: 0 0 1em; }
 @media(prefers-reduced-motion:reduce){
   .home-page .section--deep .card .card__link span{transition:none}
 }
+
+/* Fase 6 — refinamento mobile: leitura, toque e prevenção de overflow */
+@media (max-width: 480px) {
+  .home-page .fbsj-trust__inner {
+    grid-template-columns: 1fr;
+  }
+  .home-page .fbsj-trust__inner > div {
+    min-height: 0;
+    grid-template-columns: 34px minmax(0, 1fr);
+    padding: 15px 16px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(113,175,255,.12);
+  }
+  .home-page .fbsj-trust__inner > div:nth-last-child(-n+2) {
+    border-bottom: 1px solid rgba(113,175,255,.12);
+  }
+  .home-page .fbsj-trust__inner > div:last-child {
+    border-bottom: 0;
+  }
+  .home-page .fbsj-trust__inner b {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  .home-page .fbsj-trust__inner small {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+  .home-page .fbsj-problem__intro h2 {
+    font-size: clamp(27px, 8vw, 30px);
+  }
+  .home-page .home-contact .contact__list a,
+  .home-page .home-contact .contact__list p,
+  .footer a {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav__menu a:not(.btn) {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+  }
+  .nav__toggle {
+    flex: 0 0 46px;
+  }
+  .home-page .hero__cta .btn,
+  .home-page .home-contact .form__actions .btn {
+    min-height: 48px;
+    white-space: normal;
+  }
+  .home-page .home-contact .form input,
+  .home-page .home-contact .form select,
+  .home-page .home-contact .form textarea {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .home-page .home-contact .form__row > label {
+    min-width: 0;
+  }
+  .home-page .home-contact .form__note {
+    line-height: 1.55;
+  }
+}
+
