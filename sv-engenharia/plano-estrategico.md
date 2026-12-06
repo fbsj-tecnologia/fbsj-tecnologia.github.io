@@ -1,75 +1,65 @@
 # Plano de evolução — SV Engenharia
 
 ## Objetivo
-Transformar a página demonstrativa em uma ferramenta comercial: explicar com clareza o que a empresa oferece, gerar confiança e facilitar pedidos de orçamento.
+Transformar a página demonstrativa em uma ferramenta comercial, apresentando os serviços e facilitando pedidos de orçamento.
 
 ## Método aplicado
-Revisão inspirada no MegaBrain de Thiago Finch. Esta entrega é uma aplicação metodológica dentro deste projeto; não representa instalação nem execução do software MegaBrain, ingestão automatizada de especialistas ou clonagem cognitiva.
+Revisão inspirada no MegaBrain de Thiago Finch, com perspectivas de marketing, receita, UX/UI, SEO, crítica metodológica e advogado do diabo. Esta é uma aplicação metodológica no projeto, não uma instalação ou execução do software MegaBrain.
 
-## 1. Base de conhecimento disponível
-Fontes usadas nesta revisão:
-- Protótipo atual em `index.html`.
-- Contexto fornecido na conversa: a página será apresentada a Manoel, ligado à SV Engenharia; o protótipo deve permanecer em pasta separada no repositório da FBSJ.
-- Documentação pública do projeto Mega Brain: https://github.com/thiagofinch/mega-brain
+## 1. Fonte institucional recebida
+Dados extraídos do print do perfil `manoelseverodas` enviado pelo usuário:
+- Marca: SV Engenharia.
+- Responsável apresentado: Engenheiro Manoel.
+- Telefone/WhatsApp: (11) 98532-4225.
+- E-mail: engesevero2@gmail.com.
+- Serviços divulgados: reformas em geral, hidráulica, elétrica, civil, pintura, ar-condicionado e projetos.
+- O post tem a legenda “Engenharia hidráulica”.
 
-Não foram fornecidos documentos institucionais da SV Engenharia, lista oficial de serviços, fotos de obras, dados de contato, endereço, registros profissionais ou depoimentos. Portanto, nenhum desses dados deve ser presumido.
+O endereço aparece parcialmente cortado na imagem. É possível ler o início “Rua Taquari, 637” e a indicação “São Paulo - SP”, mas o restante não está legível com segurança. Por isso, o endereço não foi publicado.
 
-## 2. Conselho de revisão (Conclave)
+## 2. Conclave — revisão multidisciplinar
 
-### Diretor de Marketing (CMO)
-- Posicionar a página em torno das necessidades do cliente, não apenas de uma lista genérica de serviços.
-- Usar linguagem objetiva e orientada a benefícios, sem prometer resultados não comprovados.
-- Priorizar uma mensagem principal e uma chamada para orçamento.
+### Marketing (CMO)
+- Apresentar as sete áreas de serviço com linguagem direta.
+- Dar destaque à amplitude de atuação em reformas e engenharia.
+- Manter a identidade visual alinhada à marca enviada.
 
-### Diretor de Receita (CRO)
-- O objetivo principal deve ser gerar contatos comerciais qualificados.
-- O CTA precisa levar a um canal real e funcional (WhatsApp, telefone ou formulário).
-- Sem canal de contato confirmado, a página ainda não está pronta para uma campanha de aquisição.
+### Receita (CRO)
+- Usar WhatsApp como principal conversão.
+- Deixar o telefone e e-mail visíveis na seção de contato.
+- Usar mensagem pré-preenchida no botão fixo mobile para facilitar o primeiro contato.
 
-### Especialista em UX/UI
-- Manter navegação curta, leitura rápida e boa experiência mobile.
-- Exibir serviços, portfólio e contato em ordem lógica.
-- Substituir imagens genéricas por fotos reais autorizadas antes da publicação comercial.
+### UX/UI
+- Manter navegação curta e responsiva.
+- Priorizar o CTA de WhatsApp no celular.
+- Organizar serviços em cartões de leitura rápida.
 
-### Especialista em SEO
-- Cada serviço confirmado deve ter texto próprio e específico.
-- Incluir cidade/região de atendimento somente após confirmação.
-- Adicionar dados estruturados locais apenas com razão social/nome comercial, endereço e contatos corretos.
-- Evitar páginas e palavras-chave que anunciem serviços não prestados.
+### SEO
+- Atualizar título e descrição com os serviços confirmados.
+- Incluir somente dados de contato fornecidos.
+- Não inserir endereço estruturado enquanto o endereço completo não estiver legível e confirmado.
 
 ### Crítico metodológico
-- A lista atual de serviços (engenharia civil, instalações elétricas, hidráulicas, projetos e reformas) é ilustrativa e não foi validada pela empresa.
-- As imagens do portfólio são ilustrativas; não podem ser apresentadas como obras executadas pela SV Engenharia.
-- Não há evidência para alegações de tempo de mercado, quantidade de obras, certificações, equipe, garantias ou diferenciais técnicos.
+- Os serviços e contatos acima foram extraídos do material enviado.
+- Não há comprovação no print sobre certificações, tempo de mercado, quantidade de obras, garantias, equipe ou área geográfica de atendimento.
+- As fotos atuais do portfólio são ilustrativas e não podem ser apresentadas como obras executadas pela SV Engenharia.
 
 ### Advogado do diabo
-- Uma página visualmente bonita, mas com serviços genéricos e sem contato funcional, pode reduzir a confiança em vez de gerar negócios.
-- Publicar fotos de banco de imagens como se fossem projetos próprios criaria risco de comunicação enganosa.
-- Um botão de orçamento que apenas rola até um bloco sem telefone, WhatsApp ou formulário não conclui a conversão.
+- A página precisa deixar claro que as imagens do portfólio são ilustrativas até receber fotos reais.
+- Não se deve afirmar especialidades, credenciais ou cobertura regional além do que foi confirmado.
+- O canal de contato precisa funcionar; o WhatsApp foi conectado ao número que aparece no material.
 
-### Sintetizador
-A estrutura visual atual é uma boa base de apresentação, mas ainda é um protótipo. A maior melhoria comercial não é adicionar mais efeitos visuais: é substituir conteúdo provisório por informações verificadas e conectar o CTA a um canal real.
+### Síntese
+A página foi atualizada com os serviços divulgados, o nome do responsável, WhatsApp e e-mail. O endereço completo continua pendente porque está cortado no print.
 
-## 3. Prioridades para a próxima versão
-
-| Prioridade | Ação | Critério de aceite |
+## 3. Próximas melhorias
+| Prioridade | Ação | Critério |
 |---|---|---|
-| P0 | Confirmar serviços realmente oferecidos | Lista aprovada por Manoel |
-| P0 | Adicionar WhatsApp/telefone/e-mail | Testar clique e recebimento |
-| P0 | Trocar imagens ilustrativas | Fotos reais autorizadas ou identificação explícita de imagem ilustrativa |
-| P1 | Escrever apresentação institucional | Texto aprovado pela empresa |
-| P1 | Informar região de atendimento | Cidade/UF confirmadas |
-| P1 | Incluir projetos/cases | Descrição, fotos e autorização |
-| P2 | SEO local e dados estruturados | Dados comerciais completos e consistentes |
-| P2 | Medição de conversões | Evento de clique/contato validado |
+| P1 | Confirmar endereço completo | Transcrição legível/confirmada |
+| P1 | Receber fotos reais de obras | Autorização de uso |
+| P2 | Confirmar texto institucional e diferenciais | Aprovação do Engenheiro Manoel |
+| P2 | Confirmar região de atendimento | Cidade/UF ou municípios atendidos |
+| P2 | Configurar métricas de conversão | Clique no WhatsApp e envio de contato medidos |
 
-## 4. Dados necessários para fechar a versão comercial
-1. Nome oficial que deve aparecer no site.
-2. Serviços que a SV Engenharia realmente executa.
-3. Cidade e região de atendimento.
-4. WhatsApp e e-mail comercial.
-5. Fotos reais de obras/projetos (se houver).
-6. Diferenciais comprováveis, registros e certificações que a empresa autorize divulgar.
-
-## 5. Regra de governança
-Não publicar como fato nenhum serviço, projeto, certificação, depoimento, número, endereço ou resultado que não tenha sido confirmado pela SV Engenharia. O protótipo permanece isolado em `sv-engenharia/` e não altera a página principal da FBSJ.
+## 4. Governança
+Não publicar como fato nenhum serviço, certificação, depoimento, número, endereço ou resultado que não tenha sido confirmado. O projeto permanece isolado em `sv-engenharia/` e não altera a página principal da FBSJ.
