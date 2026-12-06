@@ -1,28 +1,30 @@
 # FBSJ Tecnologia
 
-> Empresa brasileira de desenvolvimento de software sob medida, integrações, APIs, automação e modernização de sistemas legados. Atendimento exclusivamente remoto para empresas de todo o Brasil.
+> Empresa brasileira de desenvolvimento de software: sustentação e modernização de sistemas .NET, do legado ao moderno, terceirização de desenvolvimento .NET e Angular e integração de sistemas e APIs. Sede em Brasília-DF, atendimento remoto em todo o Brasil.
 
 ## Site oficial
 - https://fbsj-tecnologia.com.br/
 
 ## Sobre a empresa
-A FBSJ Tecnologia e Desenvolvimento LTDA - EPP desenvolve e evolui soluções de software para empresas. O atendimento é realizado exclusivamente de forma remota, em todo o território brasileiro. A empresa atua com desenvolvimento .NET/C#, sistemas sob medida, APIs REST, integração de sistemas, automação de processos e manutenção e modernização de aplicações legadas.
+A FBSJ Tecnologia e Desenvolvimento LTDA - EPP desenvolve e evolui soluções de software para empresas. Sede em Brasília-DF, atendimento remoto em todo o Brasil. Atua como capacidade técnica complementar para fábricas de software, consultorias e empresas com TI própria, por projeto fechado, pacote de horas ou capacidade mensal. A empresa atua com desenvolvimento .NET/C#, sistemas sob medida, APIs REST, integração de sistemas, automação de processos e manutenção e modernização de aplicações legadas.
 
 ## Serviços
-- Desenvolvimento de sistemas sob medida: https://fbsj-tecnologia.com.br/desenvolvimento-sistemas/
-- Modernização de sistemas legados: https://fbsj-tecnologia.com.br/modernizacao-sistemas-legados/
+- Sustentação e manutenção de sistemas: https://fbsj-tecnologia.com.br/sustentacao-sistemas/
+- Terceirização de desenvolvimento .NET e Angular: https://fbsj-tecnologia.com.br/terceirizacao-desenvolvimento-net/
 - Integração de sistemas e APIs: https://fbsj-tecnologia.com.br/integracao-sistemas-apis/
-- Automação de processos empresariais: https://fbsj-tecnologia.com.br/automacao-processos/
+- Modernização de sistemas legados: https://fbsj-tecnologia.com.br/modernizacao-sistemas-legados/
+- Desenvolvimento de sistemas sob medida: https://fbsj-tecnologia.com.br/desenvolvimento-sistemas/
 - Catálogo de soluções: https://fbsj-tecnologia.com.br/solucoes/
 - Demonstrações: https://fbsj-tecnologia.com.br/demonstracoes/
 - Diagnóstico digital inicial: https://fbsj-tecnologia.com.br/diagnostico/
 
 ## Tecnologias e conhecimentos
-C#, .NET, ASP.NET, VB.NET, ASP Classic, Angular, JavaScript, SQL Server, Oracle e APIs REST. A escolha de tecnologia depende dos requisitos e do ambiente de cada projeto.
+C#, .NET, ASP.NET, ASP.NET WebForms, VB.NET, VB6, ASP Classic, WCF, Angular, TypeScript, JavaScript, SQL Server, Oracle e APIs REST. A escolha de tecnologia depende dos requisitos e do ambiente de cada projeto.
 
 ## Contato
 - WhatsApp: https://wa.me/5561986183317
 - E-mail: contato@fbsj-tecnologia.com.br
+- LinkedIn: https://www.linkedin.com/company/fbsj-tecnologia/
 - Instagram: https://www.instagram.com/fbsj_tecnologia/
 
 ## Orientações
